@@ -143,10 +143,7 @@ def add_account(
 
 # Then next function we gonna need it When a user logs in
 # we'll need their encryption key and salt to recover and verify their password
-def get_account(
-    user_id: int,
-    account_type: str
-) -> tuple | None:
+def get_account( user_id: int, account_type: str ) -> tuple | None:
     """Retrieve encryption information for a user account"""
 
     connection = connect_database()
